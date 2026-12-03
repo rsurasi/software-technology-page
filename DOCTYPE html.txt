@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Software Technology</title>
+
+    <style>
+        /* General Page Styling */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Container */
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header */
+        h1 {
+            text-align: center;
+            color: #0066cc;
+            border-bottom: 3px solid #0066cc;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #004080;
+            margin-top: 25px;
+        }
+
+        /* Paragraphs */
+        p {
+            font-size: 16px;
+            text-align: justify;
+        }
+
+        /* Lists */
+        ul, ol {
+            background-color: #f8f9fa;
+            padding: 20px 40px;
+            border-left: 4px solid #0066cc;
+            border-radius: 5px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Introduction to Software Technology</h1>
+
+        <p>
+            Software technology refers to the development, design,
+            implementation, testing, and maintenance of software applications
+            used to meet business and personal needs.
+        </p>
+
+        <br aria-hidden="true">
+
+        <h2>Key Areas of Software Technology</h2>
+
+        <ul>
+            <li>Software Development</li>
+            <li>Web Development</li>
+            <li>Database Management</li>
+            <li>Cloud Computing</li>
+            <li>Cybersecurity</li>
+        </ul>
+
+        <h2>Importance of Software Technology</h2>
+
+        <p>
+            Software technology has transformed modern society by enabling
+            communication, automation, data management, and digital innovation
+            across industries such as healthcare, finance, education, and government.
+        </p>
+
+        <h2>Popular Programming Languages</h2>
+
+        <ol>
+            <li>Python</li>
+            <li>Java</li>
+            <li>JavaScript</li>
+            <li>C#</li>
+            <li>C++</li>
+        </ol>
+
+        <h2>Future of Software Technology</h2>
+
+        <p>
+            Emerging technologies such as Artificial Intelligence (AI),
+            Machine Learning (ML), Internet of Things (IoT), and Cloud Computing
+            continue to shape the future of software development and digital transformation.
+        </p>
+
+        <footer>
+            © 2026 Introduction to Software Technology
+        </footer>
+
+    </div>
+
+</body>
+</html>
